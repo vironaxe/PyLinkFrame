@@ -1,0 +1,8 @@
+# Screen capture
+mss==9.0.1
+
+# Image encoding/decoding and display support
+Pillow==10.4.0
+
+# Remote keyboard/mouse injection on the host machine
+pyautogui==0.9.54
